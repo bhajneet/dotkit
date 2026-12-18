@@ -8,8 +8,10 @@ cursor-text = cell-background
 # Defaults for testing CLI/TUIs: Apple System Colors Light, GitHub Light Default
 theme = light:tailwind-light,dark:tailwind-dark
 
+font-size = 16
 font-family = "JetBrainsMono Nerd Font Mono"
 font-family = "Sant Lipi"
+adjust-cell-height = 16%
 
 copy-on-select = clipboard
 selection-clear-on-copy = true

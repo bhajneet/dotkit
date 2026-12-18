@@ -7,20 +7,24 @@ dotkit run :tools/brew
 
 ---
 
-map brew tap {{1}}
+# oMLX
+xcodebuild -downloadComponent MetalToolchain
+brew tap jundot/omlx https://github.com/jundot/omlx
+brew trust jundot/omlx
+brew install jundot/omlx/omlx --with-custom-kernel
 
 ---
 
 map brew install {{1}}
 
-# Mac App Store
+# macOS Automation & App Management
 mas
+dockutil
+duti
 
 # Development
-pi-coding-agent
 gh
 go
-dart
 cmake
 fnm
 rustup
@@ -29,42 +33,36 @@ python@3.13
 uv
 watchman
 pipx
+omlx
 
 # CLI Utilities
-dockutil
 ripgrep
 eza
 jq
 aria2
 ncdu
 yt-dlp
-mosh
-lynx
+fastfetch
+hyperfine
 
 # Editors
 kakoune
 ffmpeg
-ffprobe
+# ffprobe should be automatically bundled with ffmpeg
+
 
 ---
 
 map brew install --cask {{1}}
 
 # Development
-block-goose
 claude
 claude-code
 android-studio
 visual-studio-code
-ghostty
-warp
 docker
-podman-desktop
-utm
-hammerspoon
 
 # Window Management / Desktop
-amethyst
 rectangle
 linearmouse
 
